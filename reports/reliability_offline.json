@@ -1,0 +1,112 @@
+[
+ {
+  "fault_rate": 0.0,
+  "resilience": false,
+  "completed": 1.0,
+  "task_f1": 0.9401,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 0.0,
+  "steps_on_fallback": 0.0,
+  "latency_p50_s": 0.018
+ },
+ {
+  "fault_rate": 0.0,
+  "resilience": true,
+  "completed": 1.0,
+  "task_f1": 0.9401,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 0.0,
+  "steps_on_fallback": 0.0,
+  "latency_p50_s": 0.017
+ },
+ {
+  "fault_rate": 0.05,
+  "resilience": false,
+  "completed": 0.2917,
+  "task_f1": 0.8494,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 0.0,
+  "steps_on_fallback": 0.0,
+  "latency_p50_s": 0.02
+ },
+ {
+  "fault_rate": 0.05,
+  "resilience": true,
+  "completed": 1.0,
+  "task_f1": 0.9401,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 1.0,
+  "steps_on_fallback": 0.0833,
+  "latency_p50_s": 0.072
+ },
+ {
+  "fault_rate": 0.1,
+  "resilience": false,
+  "completed": 0.125,
+  "task_f1": 0.9091,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 0.0,
+  "steps_on_fallback": 0.0,
+  "latency_p50_s": 0.016
+ },
+ {
+  "fault_rate": 0.1,
+  "resilience": true,
+  "completed": 1.0,
+  "task_f1": 0.9401,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 1.5833,
+  "steps_on_fallback": 0.25,
+  "latency_p50_s": 0.075
+ },
+ {
+  "fault_rate": 0.2,
+  "resilience": false,
+  "completed": 0.1667,
+  "task_f1": 0.9318,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 0.0,
+  "steps_on_fallback": 0.0,
+  "latency_p50_s": 0.015
+ },
+ {
+  "fault_rate": 0.2,
+  "resilience": true,
+  "completed": 1.0,
+  "task_f1": 0.9401,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 2.6667,
+  "steps_on_fallback": 0.5,
+  "latency_p50_s": 0.169
+ },
+ {
+  "fault_rate": 0.3,
+  "resilience": false,
+  "completed": 0.0,
+  "task_f1": null,
+  "decision_correct": null,
+  "missed_reviews": 0,
+  "failed_attempts": null,
+  "steps_on_fallback": null,
+  "latency_p50_s": null
+ },
+ {
+  "fault_rate": 0.3,
+  "resilience": true,
+  "completed": 1.0,
+  "task_f1": 0.9401,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 4.75,
+  "steps_on_fallback": 0.75,
+  "latency_p50_s": 0.275
+ }
+]

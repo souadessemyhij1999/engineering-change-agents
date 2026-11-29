@@ -1,0 +1,16 @@
+# USD per million tokens, used for the cost columns. These are placeholders:
+# check the current Anthropic price list and your contract before comparing
+# costs. Cached calls are reported with their original cost.
+models:
+  claude-haiku-5-5:
+    input_per_mtok: 1.00
+    output_per_mtok: 5.00
+  claude-sonnet-5-5:
+    input_per_mtok: 3.00
+    output_per_mtok: 15.00
+  claude-opus-5-5:
+    input_per_mtok: 5.00
+    output_per_mtok: 25.00
+  default:
+    input_per_mtok: 0.0
+    output_per_mtok: 0.0

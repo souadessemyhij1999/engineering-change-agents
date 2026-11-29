@@ -1,0 +1,35 @@
+name: llm-eval
+
+# Runs the Claude agents on the labelled change requests. Manual only, it costs
+# money. Needs a repository secret ANTHROPIC_API_KEY (Settings -> Secrets and
+# variables -> Actions). The key is never printed or committed.
+on:
+  workflow_dispatch:
+    inputs:
+      reliability:
+        description: "also run the fault-injection experiment with Claude (about 5x the calls)"
+        type: boolean
+        default: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CHANGEFLOW_DATABASE_URL: sqlite:///llm_eval.db
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && pip install --no-deps -e .
+      - name: check the secret exists
+        run: test -n "$ANTHROPIC_API_KEY" || (echo "::error::add the ANTHROPIC_API_KEY repository secret" && exit 1)
+      - run: changeflow eval --mode llm --out reports/eval_llm.json
+      - if: ${{ inputs.reliability }}
+        run: changeflow reliability --mode llm --rates 0 0.1 0.3 --out reports/reliability_llm.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: llm-eval
+          path: reports/

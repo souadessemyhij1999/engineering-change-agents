@@ -1,0 +1,39 @@
+# Work packages the planning agent can schedule. `source` is the help-doc
+# section that requires the task; `weeks` is the planning duration;
+# `after` lists tasks that must finish first when both are in a plan.
+tasks:
+  drawing_update:            {owner: design engineer, weeks: 1, source: "change-process#Drawing and BOM updates"}
+  safety_impact_analysis:    {owner: functional safety team, weeks: 2, source: "functional-safety#Safety impact analysis"}
+  confirmation_review:       {owner: safety assessor, weeks: 3, source: "functional-safety#Independent confirmation review", after: [safety_impact_analysis]}
+  emc_retest:                {owner: EMC engineer, weeks: 5, source: "emc-and-electrical#When an EMC re-test is needed", after: [drawing_update, hil_regression]}
+  hv_insulation_test:        {owner: validation team, weeks: 1, source: "emc-and-electrical#High-voltage safety", after: [drawing_update]}
+  thermal_validation:        {owner: validation team, weeks: 2, source: "thermal-and-mechanical#Winding temperature", after: [drawing_update, hil_regression]}
+  nvh_test:                  {owner: validation team, weeks: 1, source: "thermal-and-mechanical#Bearings and gears", after: [drawing_update]}
+  durability_test:           {owner: validation team, weeks: 8, source: "validation-and-testing#Durability test", after: [drawing_update]}
+  joint_validation:          {owner: validation team, weeks: 1, source: "thermal-and-mechanical#Fasteners", after: [drawing_update]}
+  mechanical_validation:     {owner: validation team, weeks: 4, source: "materials-and-compliance#Material substitution", after: [drawing_update]}
+  pv_testing:                {owner: validation team, weeks: 4, source: "validation-and-testing#Design validation and production validation"}
+  supplier_audit:            {owner: supplier quality, weeks: 6, source: "supplier-management#Approved supplier list"}
+  imds_update:               {owner: materials compliance, weeks: 2, source: "materials-and-compliance#IMDS"}
+  materials_compliance_review: {owner: materials compliance, weeks: 2, source: "materials-and-compliance#PFAS phase-out"}
+  ppap_submission:           {owner: supplier quality, weeks: 2, source: "change-process#Customer notification and PPAP",
+                              after: [imds_update, supplier_audit, joint_validation, mechanical_validation, nvh_test, durability_test, pv_testing, emc_retest, hv_insulation_test]}
+  customer_notification:     {owner: program manager, weeks: 12, source: "change-process#Customer notification and PPAP"}
+  hil_regression:            {owner: software team, weeks: 1, source: "software-and-cybersecurity#Software regression testing"}
+  software_release_board:    {owner: software release board, weeks: 2, source: "software-and-cybersecurity#Software release board", after: [hil_regression, safety_impact_analysis]}
+  cybersecurity_assessment:  {owner: product security, weeks: 2, source: "software-and-cybersecurity#Cybersecurity and software updates"}
+  homologation_review:       {owner: homologation lead, weeks: 1, source: "homologation#Type approval relevance"}
+  customer_approval:         {owner: customer, weeks: 6, source: "homologation#Customer approval before release", after: [homologation_review]}
+  tooling_quote:             {owner: purchasing, weeks: 2, source: "cost-and-approval#Tooling changes"}
+  last_time_buy:             {owner: purchasing, weeks: 1, source: "supplier-management#Last-time buy and obsolescence"}
+
+risk_categories:
+  safety: functional safety of an ASIL-rated part or its software
+  emc: electromagnetic compatibility and high-voltage behaviour
+  thermal: winding temperature, cooling, losses
+  mechanical: strength, durability, NVH, joints
+  material_compliance: restricted substances, PFAS, IMDS
+  supply: supplier, location, single source, obsolescence
+  software: software and calibration changes, cybersecurity
+  homologation: vehicle type approval and customer approval
+  cost: cost above 100,000 EUR or a missing cost estimate

@@ -1,0 +1,1512 @@
+{
+ "mode": "offline",
+ "faults": {
+  "tool_error_rate": 0.0,
+  "tool_slow_rate": 0.0,
+  "llm_error_rate": 0.0,
+  "agent_error_rate": 0.0,
+  "slow_seconds": 5.0,
+  "seed": 0
+ },
+ "resilience": true,
+ "n": 24,
+ "summary": {
+  "completed": 1.0,
+  "parts_f1": 1.0,
+  "change_type_f1": 0.9722,
+  "cost_exact": 1.0,
+  "evidence_recall": 0.7639,
+  "evidence_count": 10.4583,
+  "risk_precision": 0.9361,
+  "risk_recall": 1.0,
+  "risk_f1": 0.9569,
+  "class_correct": 0.9583,
+  "task_precision": 0.9249,
+  "task_recall": 0.9917,
+  "task_f1": 0.9401,
+  "plan_valid": 1.0,
+  "plan_weeks": 11.0833,
+  "decision_correct": 1.0,
+  "approvals_f1": 0.9722,
+  "citations_valid": 1.0,
+  "latency_s": 0.0515,
+  "cost_usd": 0.0,
+  "tokens": 0.0,
+  "tool_calls": 8.75,
+  "failed_attempts": 0.0,
+  "steps_on_fallback": 0.0,
+  "gate_fired": 0.625,
+  "review_recall": 1.0,
+  "review_precision": 0.9333,
+  "missed_reviews": 0,
+  "latency_p50_s": 0.018,
+  "latency_p95_s": 0.022,
+  "cost_total_usd": 0.0
+ },
+ "items": [
+  {
+   "id": "ECR-01",
+   "title": "Zinc-nickel coating for housing bolts",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.8,
+    "evidence_count": 9.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.82853,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 8.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-24e68e7592",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-02",
+   "title": "Second source for DC-link capacitor",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.75,
+    "evidence_count": 10.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01617,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 8.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-5c40f408ef",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-03",
+   "title": "Raise inverter switching frequency to 16 kHz",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.6,
+    "evidence_count": 12.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.0178,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 9.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "reject",
+   "gold_decision": "reject",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-665cdcd728",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-04",
+   "title": "Fix typo in gear set drawing title block",
+   "class": "C",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 1.0,
+    "evidence_count": 5.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 1.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.019960000000000002,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 7.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "approve",
+   "gold_decision": "approve",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-7a0d42c633",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-05",
+   "title": "New supplier for motor temperature sensor",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.75,
+    "evidence_count": 11.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.02052,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 9.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-3f9b89cb31",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-06",
+   "title": "Peak power increase to 270 kW by calibration",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.6666666666666666,
+    "evidence_count": 13.0,
+    "risk_precision": 0.8,
+    "risk_recall": 1.0,
+    "risk_f1": 0.888888888888889,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.019899999999999998,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 9.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-fb1924c422",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-07",
+   "title": "PTFE lip for shaft seal",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.8,
+    "evidence_count": 9.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01661,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 8.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-4b74aafaea",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-08",
+   "title": "Move gear machining to Hungarian plant",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 0.6666666666666666,
+    "cost_exact": 1.0,
+    "evidence_recall": 1.0,
+    "evidence_count": 9.0,
+    "risk_precision": 0.5,
+    "risk_recall": 1.0,
+    "risk_f1": 0.6666666666666666,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.02116,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 9.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-12b0da6bff",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-09",
+   "title": "Gear tip relief to reduce whine",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.6,
+    "evidence_count": 7.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01728,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 8.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-d83e43877c",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-10",
+   "title": "Remove position sensor plausibility check",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.625,
+    "evidence_count": 15.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.02088,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 12.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "reject",
+   "gold_decision": "reject",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-ba4aad6db2",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-11",
+   "title": "Halogen-free jacket for signal harness",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.75,
+    "evidence_count": 10.0,
+    "risk_precision": 0.3333333333333333,
+    "risk_recall": 1.0,
+    "risk_f1": 0.5,
+    "class_correct": 0.0,
+    "review_pred": 1.0,
+    "review_gold": 0.0,
+    "task_precision": 0.5714285714285714,
+    "task_recall": 1.0,
+    "task_f1": 0.7272727272727273,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 0.3333333333333333,
+    "citations_valid": 1.0,
+    "latency_s": 0.01477,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 8.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-bd2f8ff45c",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-12",
+   "title": "Gate driver board layout change for hot spot",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.625,
+    "evidence_count": 11.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01402,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 9.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-24e5413197",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-13",
+   "title": "Cheaper housing alloy AlSi9Cu3",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.6666666666666666,
+    "evidence_count": 11.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.02102,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 8.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-204f7352cd",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-14",
+   "title": "Lower coolant pump speed at idle",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.6666666666666666,
+    "evidence_count": 14.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.017410000000000002,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 11.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-79d1c0cd97",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-15",
+   "title": "New UDS service for inverter temperatures",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.6666666666666666,
+    "evidence_count": 13.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.02235,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 9.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-fc7937f498",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-16",
+   "title": "Power module end of life",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.7,
+    "evidence_count": 14.0,
+    "risk_precision": 0.8333333333333334,
+    "risk_recall": 1.0,
+    "risk_f1": 0.9090909090909091,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01875,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 10.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-b27a44e722",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-17",
+   "title": "Steel bearing instead of hybrid ceramic",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.6666666666666666,
+    "evidence_count": 10.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01778,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 9.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-c14bb24528",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-18",
+   "title": "Coolant pump noise",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 1.0,
+    "evidence_count": 8.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 0.25,
+    "task_recall": 1.0,
+    "task_f1": 0.4,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01388,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 7.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "needs_more_info",
+   "gold_decision": "needs_more_info",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-8da722c428",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-19",
+   "title": "Higher torque for housing bolts",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 1.0,
+    "evidence_count": 11.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 1.0,
+    "task_recall": 0.8,
+    "task_f1": 0.888888888888889,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01795,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 10.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-7dd28e35ea",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-20",
+   "title": "Gold-plated contacts for HV connector",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.5,
+    "evidence_count": 9.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01677,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 8.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-0c8dc1b9c5",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-21",
+   "title": "Move stator production to Brno",
+   "class": "B",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 0.6666666666666666,
+    "cost_exact": 1.0,
+    "evidence_recall": 1.0,
+    "evidence_count": 9.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01719,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 9.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-ad6de8699e",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-22",
+   "title": "Leaded solder for gate driver rework",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.75,
+    "evidence_count": 14.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 0.375,
+    "task_recall": 1.0,
+    "task_f1": 0.5454545454545454,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01841,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 10.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "reject",
+   "gold_decision": "reject",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-e2a837414e",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-23",
+   "title": "New supplier part number on coolant pump drawing",
+   "class": "C",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 1.0,
+    "evidence_count": 6.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 0.0,
+    "review_gold": 0.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 1.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01394,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 7.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 0.0
+   },
+   "decision": "approve",
+   "gold_decision": "approve",
+   "status": "completed",
+   "error": null,
+   "run_id": "eval-c722ba7bf8",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  },
+  {
+   "id": "ECR-24",
+   "title": "New motor sub-supplier inside parking lock actuator",
+   "class": "A",
+   "metrics": {
+    "completed": 1.0,
+    "parts_f1": 1.0,
+    "change_type_f1": 1.0,
+    "cost_exact": 1.0,
+    "evidence_recall": 0.75,
+    "evidence_count": 11.0,
+    "risk_precision": 1.0,
+    "risk_recall": 1.0,
+    "risk_f1": 1.0,
+    "class_correct": 1.0,
+    "review_pred": 1.0,
+    "review_gold": 1.0,
+    "task_precision": 1.0,
+    "task_recall": 1.0,
+    "task_f1": 1.0,
+    "plan_valid": 1.0,
+    "plan_weeks": 12.0,
+    "decision_correct": 1.0,
+    "approvals_f1": 1.0,
+    "citations_valid": 1.0,
+    "latency_s": 0.01395,
+    "cost_usd": 0.0,
+    "tokens": 0.0,
+    "tool_calls": 8.0,
+    "failed_attempts": 0.0,
+    "steps_on_fallback": 0.0,
+    "gate_fired": 1.0
+   },
+   "decision": "approve_with_conditions",
+   "gold_decision": "approve_with_conditions",
+   "status": "approved",
+   "error": null,
+   "run_id": "eval-59b046f46a",
+   "strategies": [
+    [
+     "requirements",
+     "rules"
+    ],
+    [
+     "research",
+     "rules"
+    ],
+    [
+     "risk",
+     "rules"
+    ],
+    [
+     "planning",
+     "rules"
+    ],
+    [
+     "reporting",
+     "rules"
+    ]
+   ]
+  }
+ ]
+}

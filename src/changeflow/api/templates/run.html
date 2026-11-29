@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}{{ r.ecr_id or 'ECR' }} · changeflow{% endblock %}
+{% block body %}
+{% if r.status == 'running' %}<meta http-equiv="refresh" content="2">{% endif %}
+<div class="row" style="margin-bottom:14px">
+  <h1 style="margin:0">{{ r.ecr_id or r.id[:8] }} · {{ r.title }}</h1>
+  <span class="pill s-{{ r.status }}">{{ labels.get(r.status, r.status) }}</span>
+</div>
+{% if r.error %}<div class="card" style="border-color:#efb5ae"><b>Error:</b> {{ r.error }}</div>{% endif %}
+<div class="two">
+<div>
+  {% if waiting %}
+  <div class="card" style="border-color:#f0cf96; background:#fffaf0">
+    <h2>Your review is needed</h2>
+    <p class="muted" style="margin-top:0">Why: {{ reasons|join('; ') }}. Read the decision document below, then sign it off, send it back, or ask the agents to revise it.</p>
+    <form method="post" action="/runs/{{ r.id }}/review">
+      <div class="row"><div style="flex:1;min-width:180px"><label>Reviewer</label><input name="reviewer" required placeholder="your name"></div>
+      {% if token_required %}<div style="flex:1;min-width:180px"><label>API token</label><input name="token" type="password"></div>{% endif %}</div>
+      <label>Comment (required when asking for changes)</label><textarea name="comment" style="min-height:70px"></textarea>
+      <div class="row" style="margin-top:12px">
+        <button class="primary" name="decision" value="approve">Sign off</button>
+        <button name="decision" value="request_changes">Ask for changes</button>
+        <button class="danger" name="decision" value="reject">Send back</button>
+      </div>
+    </form>
+  </div>
+  {% endif %}
+  <div class="card report">{{ report_html|safe if report_html else '<p class="muted">The agents are still working…</p>'|safe }}</div>
+</div>
+<div>
+  <div class="card">
+    <h2>Request</h2>
+    <p style="margin:0">{{ r.description }}</p>
+  </div>
+  <div class="card">
+    <h2>Agents</h2>
+    {% set by = trace.summary.by_node %}
+    {% set maxd = (by.values()|map(attribute='duration_ms')|max) if by else 1 %}
+    <table>
+      <tr><th>Step</th><th>Produced by</th><th>Time</th><th>Tools</th><th>Fails</th></tr>
+      {% for node, s in by.items() if node not in ('human_review',) %}
+      <tr><td>{{ node }}</td><td class="muted">{{ s.strategy or '' }}</td>
+          <td><div class="bar" style="width:{{ (60 * s.duration_ms / (maxd or 1))|round|int }}px"></div>{{ '%.0f'|format(s.duration_ms) }} ms</td>
+          <td>{{ s.tool_calls }}</td><td>{{ s.errors }}</td></tr>
+      {% endfor %}
+    </table>
+    <p class="muted" style="margin-bottom:0">{{ trace.summary.total.get('tool_calls', 0) }} MCP tool calls · {{ trace.summary.total.get('llm_calls', 0) }} LLM calls ·
+       {{ trace.summary.total.get('input_tokens', 0) + trace.summary.total.get('output_tokens', 0) }} tokens · ${{ '%.4f'|format(trace.summary.total.get('cost_usd', 0)) }}</p>
+  </div>
+  {% if reviews %}
+  <div class="card"><h2>Reviews</h2>
+    <table>{% for v in reviews %}<tr><td>{{ v.reviewer }}</td><td>{{ v.decision.replace('_',' ') }}</td><td class="muted">{{ v.comment }}</td></tr>{% endfor %}</table>
+  </div>
+  {% endif %}
+</div>
+</div>
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="grid" style="margin-bottom:18px">
+  <div class="card stat"><div class="v">{{ metrics.runs }}</div><div class="k">runs</div></div>
+  <div class="card stat"><div class="v">{{ metrics.by_status.get('awaiting_review', 0) }}</div><div class="k">waiting for review</div></div>
+  <div class="card stat"><div class="v">{{ '%.1f'|format(metrics.avg_duration_ms/1000) }} s</div><div class="k">avg agent time</div></div>
+  <div class="card stat"><div class="v">${{ '%.3f'|format(metrics.total_cost_usd) }}</div><div class="k">LLM cost (placeholder prices)</div></div>
+  <div class="card stat"><div class="v">{{ metrics.steps_on_fallback }} / {{ metrics.agent_steps }}</div><div class="k">agent steps on a fallback</div></div>
+</div>
+<div class="two">
+<div class="card">
+  <h2>Change requests</h2>
+  <table>
+    <tr><th>ECR</th><th>Title</th><th>Class</th><th>Recommendation</th><th>Status</th></tr>
+    {% for r in runs %}
+    <tr>
+      <td class="muted nowrap">{{ r.ecr_id or r.id[:8] }}</td>
+      <td><a href="/runs/{{ r.id }}">{{ r.title }}</a></td>
+      <td>{{ r.change_class or '' }}</td>
+      <td>{{ (r.decision or '').replace('_', ' ') }}</td>
+      <td><span class="pill s-{{ r.status }}">{{ labels.get(r.status, r.status) }}</span></td>
+    </tr>
+    {% else %}<tr><td colspan="5" class="muted">No runs yet.</td></tr>{% endfor %}
+  </table>
+</div>
+<div class="card">
+  <h2>New change request</h2>
+  <form method="post" action="/submit">
+    <label>Title</label><input name="title" required placeholder="e.g. Second source for DC-link capacitor">
+    <label>Description (what changes, which parts, why, cost)</label>
+    <textarea name="description" required placeholder="Purchasing asks for a second source for KD-4010 ..."></textarea>
+    {% if token_required %}<label>API token</label><input name="token" type="password">{% endif %}
+    <div class="row" style="margin-top:12px"><button class="primary">Run the agents</button><span class="muted">mode: {{ mode }}</span></div>
+  </form>
+</div>
+</div>
+{% endblock %}

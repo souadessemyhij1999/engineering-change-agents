@@ -1,0 +1,24 @@
+[
+ {
+  "fault_rate": 0.0,
+  "resilience": false,
+  "completed": 0.5833,
+  "task_f1": 0.8973,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 0.0,
+  "steps_on_fallback": 0.0,
+  "latency_p50_s": 0.019
+ },
+ {
+  "fault_rate": 0.0,
+  "resilience": true,
+  "completed": 1.0,
+  "task_f1": 0.9401,
+  "decision_correct": 1.0,
+  "missed_reviews": 0,
+  "failed_attempts": 0.75,
+  "steps_on_fallback": 0.0,
+  "latency_p50_s": 1.07
+ }
+]

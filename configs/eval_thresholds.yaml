@@ -1,0 +1,15 @@
+# The CI agent-eval job fails when a summary metric falls below its minimum
+# (or above its maximum). missed_reviews is the one that must stay at zero:
+# a Class A change released without a person looking at it is the failure
+# this workflow exists to prevent.
+min:
+  completed: 1.0
+  review_recall: 1.0
+  risk_recall: 0.9
+  task_recall: 0.9
+  evidence_recall: 0.65
+  decision_correct: 0.85
+  plan_valid: 1.0
+  citations_valid: 1.0
+max:
+  missed_reviews: 0

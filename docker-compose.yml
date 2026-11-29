@@ -1,0 +1,45 @@
+# docker compose up --build
+#   review UI + API   http://localhost:8000      (API docs at /docs)
+#   MCP tool server   http://localhost:8001/mcp  (streamable HTTP; any MCP client can use it)
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: changeflow
+      POSTGRES_PASSWORD: changeflow
+      POSTGRES_DB: changeflow
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U changeflow"]
+      interval: 3s
+      retries: 20
+
+  mcp:
+    build: .
+    command: ["changeflow", "mcp", "--http", "8001", "--host", "0.0.0.0"]
+    ports: ["8001:8001"]
+
+  api:
+    build: .
+    environment:
+      CHANGEFLOW_DATABASE_URL: postgresql+psycopg://changeflow:changeflow@postgres:5432/changeflow
+      CHANGEFLOW_MCP_SERVER: http://mcp:8001/mcp
+      CHANGEFLOW_MODE: ${CHANGEFLOW_MODE:-offline}
+      CHANGEFLOW_API_TOKEN: ${CHANGEFLOW_API_TOKEN:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      CHANGEFLOW_LANGFUSE_ENABLED: ${CHANGEFLOW_LANGFUSE_ENABLED:-false}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      LANGFUSE_HOST: ${LANGFUSE_HOST:-https://cloud.langfuse.com}
+    ports: ["8000:8000"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      mcp: {condition: service_started}
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8000/health"]
+      interval: 5s
+      retries: 20
+
+volumes:
+  pgdata:
